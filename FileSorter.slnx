@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="FileSorter.App/FileSorter.App.csproj" />
+  <Project Path="FileSorter.Tests/FileSorter.Tests.csproj" />
+</Solution>
