@@ -2,7 +2,7 @@
 
 A lightweight, configurable, and fully testable .NET console utility that automatically organizes cluttered download folders by sorting files into categorized subdirectories and cleaning up outdated installer packages.
 
-> *Note: This project was created as a hands-on exercise to refresh and practice modern .NET and C# development patterns.*
+> *Note: This project was created as a hands-on exercise to refresh and practice modern .NET and C# development patterns. *
 
 ## Features
 
