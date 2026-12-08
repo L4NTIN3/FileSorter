@@ -2,6 +2,8 @@
 
 A lightweight, configurable, and fully testable .NET console utility that automatically organizes cluttered download folders by sorting files into categorized subdirectories and cleaning up outdated installer packages.
 
+> *Note: This project was created as a hands-on exercise to refresh and practice modern .NET and C# development patterns.*
+
 ## Features
 
 - **Rule-Based Categorization:** Automatically sorts files into subfolders (`Images`, `Documents`, `Archives`, `Audio`, `Videos`, and `Others`) based on configurable extension mappings.
