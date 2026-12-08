@@ -35,3 +35,64 @@ DownloadsOrganizer/
 ├── DownloadsOrganizer.Tests/        # xUnit test suite
 │   └── FolderCleanupServiceTests.cs # In-memory unit tests using MockFileSystem
 └── README.md
+```
+
+## Getting Started
+
+### Prerequisites
+
+- [.NET 8.0 SDK](https://dotnet.microsoft.com/download) or newer
+- [Git](https://git-scm.com/)
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/L4NTIN3/FileSorter.git
+cd FileSorter
+```
+
+### 2. Restore Dependencies
+
+```bash
+dotnet restore
+```
+
+### 3. Configure (Optional)
+
+By default, the application targets the current user's `Downloads` folder. To customize the target directory, retention threshold, or file extension mappings, edit `DownloadsOrganizer.App/appsettings.json`:
+
+```json
+{
+  "OrganizerOptions": {
+    "TargetFolder": "",
+    "DeleteInstallersOlderThanDays": 30,
+    "InstallerExtensions": [ ".exe", ".msi", ".dmg", ".pkg", ".deb" ],
+    "CategoryMappings": {
+      ".jpg": "Images",
+      ".png": "Images",
+      ".pdf": "Documents",
+      ".zip": "Archives"
+    }
+  }
+}
+```
+
+> **Note:** Leaving `"TargetFolder"` empty (`""`) automatically targets your default `Downloads` directory.
+
+### 4. Run the Application
+
+```bash
+dotnet run --project DownloadsOrganizer.App
+```
+
+### 5. Run Unit Tests
+
+The test suite runs completely in memory using `MockFileSystem` and a fixed `TimeProvider`, without touching your local disk:
+
+```bash
+dotnet test
+```
+
+## License
+
+MIT
